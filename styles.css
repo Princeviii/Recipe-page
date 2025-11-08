@@ -1,0 +1,186 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+h1 {
+  font-family: "Young Serif", serif;
+  padding-top: 12px;
+  padding-bottom: 18px;
+  font-weight: 400;
+  color: hsl(24, 5%, 18%);
+}
+
+h2 {
+  font-family: "Young Serif", serif;
+  padding-bottom: 18px;
+  font-weight: 400;
+  color: hsl(14, 45%, 36%);
+}
+
+h3 {
+  font-family: "Outfit", sans-serif;
+  padding-bottom: 16px;
+  font-weight: 500;
+  color: hsl(332, 51%, 32%);
+}
+
+span {
+  font-weight: 600;
+}
+
+ul,
+ol {
+  font-weight: 700;
+  padding-left: 22px;
+  text-indent: 0;
+  list-style-position: outside;
+  color: hsl(14, 45%, 36%);
+}
+
+li {
+  font-family: "Outfit", sans-serif;
+  font-weight: 500;
+  padding-left: 12px;
+}
+
+.sub-section {
+  padding: 25px 30px 20px 30px;
+  background-color: hsl(330, 100%, 98%);
+  border-radius: 12px;
+}
+
+.subSecTxt {
+  color: hsl(332, 51%, 32%);
+}
+
+.ingredients ul,
+.instructions ol {
+  color: hsl(14, 45%, 36%);
+}
+
+p {
+  font-family: "Outfit", sans-serif;
+  font-size: 16px;
+  font-weight: 300;
+  padding-bottom: 8px;
+  padding-top: 8px;
+  color: hsl(30, 10%, 34%);
+}
+
+img {
+  width: 100%;
+  height: auto;
+  border-radius: 12px;
+}
+
+.image-omelette {
+  display: flex;
+  justify-content: center;
+}
+
+.simOmeRe,
+.ingredients,
+.instructions,
+.nutrition {
+  padding-top: 20px;
+  padding-bottom: 20px;
+}
+
+body {
+  background-color: hsl(30, 54%, 90%);
+  color: #333;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+  display: flex;
+  margin: 5% auto;
+}
+
+.container {
+  background-color: hsl(0, 0%, 100%);
+  height: 100%;
+  width: 50%;
+  padding: 40px;
+  border-radius: 16px;
+}
+
+.facts {
+  display: grid;
+  grid-template-columns: 300px 1fr;
+  font-size: 16px;
+  font-family: "Outfit", sans-serif;
+  padding: 10px;
+  padding-right: 30px;
+}
+
+.numbers {
+  font-weight: 600;
+  color: hsl(14, 45%, 36%);
+}
+
+.nutrition-table {
+  padding-left: 20px;
+  width: 100%;
+  border-collapse: collapse;
+}
+
+@media screen and (max-width: 480px) {
+  .container {
+    width: 100%;
+    padding: 40px;
+    margin: 0px;
+    border-radius: 0px;
+  }
+
+  .image-omelette {
+    width: 100vw;
+    margin-left: -50vw;
+    margin-top: -10vw;
+    left: 50%;
+    position: relative;
+  }
+
+  body {
+    margin: 0px;
+  }
+
+  h3 {
+    padding: 0px;
+  }
+
+  img {
+    border-radius: 0px;
+    margin: 0px;
+  }
+
+  .simOmeRe {
+    padding-top: 20px;
+    padding-bottom: 20px;
+  }
+
+  .subSecTxt,
+  .ingredients,
+  .instructions,
+  .nutrition {
+    padding-top: 40px;
+    padding-bottom: 40px;
+  }
+
+  .sub-section {
+    margin-top: 10px;
+  }
+  .sub-section ul {
+    padding: 0px;
+  }
+
+  .facts {
+    display: grid;
+    grid-template-columns: 160px 1fr;
+    font-size: 16px;
+    font-family: "Outfit", sans-serif;
+    padding: 10px;
+    padding-right: 30px;
+  }
+}
