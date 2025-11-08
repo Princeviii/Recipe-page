@@ -28,9 +28,9 @@ The challenge was to build out a recipe page that:
 
 ## Links
 
-Solution URL: [Add solution URL here](https://your-solution-url.com)
+Solution URL: [GitHub page](https://github.com/Princeviii/Recipe-page)
 
-- Live Site URL: [Add live site URL here](https://your-live-site-url.com)
+- Live Site URL: [live site URL](https://princeviii.github.io/Recipe-page/)
 
 ## My process
 
